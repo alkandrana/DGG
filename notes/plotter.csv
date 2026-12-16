@@ -1,1 +1,2 @@
-sequence,code,name,wordcount,tsf,pot,plotline,status,beat
+scene_name,scene_id,scene_order,word_count,status,protagonist,chapter_title,created
+The Dragon's Egg,SAC-001,1,0,pending,Erulan,Dragon's Egg,2026-12-15 20:00:15.252987-08:00
